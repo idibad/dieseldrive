@@ -3,63 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <!-- GitHub Pages SPA Redirect Decoder (Restores clean URL from 404.html redirect) -->
   <script type="text/javascript">
     (function(l) {
-      if (l.search && (l.search[1] === '/' || l.search.indexOf('?admin-login') === 0 || l.search.indexOf('?services') === 0 || l.search.indexOf('?tuning') === 0 || l.search.indexOf('?4x4') === 0 || l.search.indexOf('?contact') === 0 || l.search.indexOf('?booking') === 0 || l.search.indexOf('?admin') === 0 || l.search.indexOf('?submit-review') === 0)) {
+      if (l.search && (
+        l.search[1] === '/' ||
+        l.search.indexOf('?admin-login') === 0 ||
+        l.search.indexOf('?services') === 0 ||
+        l.search.indexOf('?tuning') === 0 ||
+        l.search.indexOf('?4x4') === 0 ||
+        l.search.indexOf('?contact') === 0 ||
+        l.search.indexOf('?booking') === 0 ||
+        l.search.indexOf('?admin') === 0 ||
+        l.search.indexOf('?submit-review') === 0
+      )) {
         var rawQuery = l.search.slice(1);
-        if (!rawQuery.startsWith('/')) rawQuery = '/' + rawQuery;
-        var decoded = rawQuery.split('&').map(function(s) { 
-          return s.replace(/~and~/g, '&')
+        if (rawQuery.charAt(0) !== '/') rawQuery = '/' + rawQuery;
+        var decoded = rawQuery.split('&').map(function(s) {
+          return s.replace(/~and~/g, '&');
         }).join('?');
         var basePath = l.pathname.endsWith('/') ? l.pathname.slice(0, -1) : l.pathname;
-        window.history.replaceState(null, null,
-            basePath + decoded + l.hash
-        );
+        window.history.replaceState(null, null, basePath + decoded + l.hash);
       }
     }(window.location));
   </script>
-  <title>Diesel Drive | Auckland's Premier Diesel & SUV Specialists</title>
-  
+
+  <title>Diesel Drive Auckland | Diesel Repair &amp; Complete Engine Rebuilds</title>
+
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Expert diesel mechanic and 4WD repair services in Auckland. Engine rebuilds, high-tech diagnostics, routine servicing, and performance tuning since 1991.">
-  <meta name="keywords" content="diesel mechanic Auckland, 4x4 repair Otahuhu, diesel service Auckland, SUV engine rebuild, diesel tuning, fleet servicing Auckland, mechanical garage">
+  <meta name="description" content="Trusted Auckland diesel mechanics specialising in diesel repair and complete engine rebuilds for Toyota Hilux, Toyota HiAce, and Ford Ranger in Ōtāhuhu since 1991.">
+  <meta name="keywords" content="diesel mechanic Auckland, diesel repair Otahuhu, complete engine rebuild Auckland, Toyota Hilux mechanic, Toyota HiAce diesel repair, Ford Ranger engine rebuild">
   <meta name="author" content="Diesel Drive">
-  
-  <!-- Open Graph / Social Media SEO -->
-  <meta property="og:title" content="Diesel Drive | Auckland's Premier Diesel & SUV Specialists">
-  <meta property="og:description" content="Expert diesel mechanic and 4x4 repair services in Auckland since 1991. Dealer-level diagnostics, tuning, and rebuilds.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Diesel Drive Auckland | Diesel Repair &amp; Complete Engine Rebuilds">
+  <meta property="og:description" content="Diesel repair and complete engine rebuild specialists for Toyota Hilux, Toyota HiAce, and Ford Ranger in Ōtāhuhu, Auckland since 1991.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dieseldrive.co.nz">
-  <meta property="og:image" content="images/hero_4x4.png">
-  
+  <meta property="og:image" content="https://dieseldrive.co.nz/images/hero-hilux-workshop.png">
+
   <!-- Canonical Link -->
   <link rel="canonical" href="https://dieseldrive.co.nz">
-  
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="images/service_diagnostics.png">
-  
-  <!-- Google Fonts -->
+
+  <!-- Inline SVG Favicon (#18181B ground with #FF6B00 geometric D mark) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2318181B'/%3E%3Cpath d='M18 16h15c10 0 17 6.8 17 16s-7 16-17 16H18V16zm9 8v16h6c5 0 8-3.1 8-8s-3-8-8-8h-6z' fill='%23FF6B00'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts (Trimmed to Inter 400/700 & Montserrat 700) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=2.4">
-  
-  <!-- Lucide Icons Library -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
 
-  <!-- JSON-LD LocalBusiness Structured Data Schema (SEO) -->
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=3.0">
+
+  <!-- Lucide Icons (Pinned CDN) -->
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+  <!-- JSON-LD LocalBusiness Structured Data -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "AutoRepair",
       "name": "Diesel Drive",
       "image": [
-        "https://dieseldrive.co.nz/images/hero_4x4.png",
-        "https://dieseldrive.co.nz/images/service_diagnostics.png"
+        "https://dieseldrive.co.nz/images/hero-hilux-workshop.png",
+        "https://dieseldrive.co.nz/images/service-engine-rebuild.png"
       ],
       "@id": "https://dieseldrive.co.nz/contact",
       "url": "https://dieseldrive.co.nz",
@@ -90,12 +99,6 @@
           ],
           "opens": "08:00",
           "closes": "17:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "08:00",
-          "closes": "13:00"
         }
       ],
       "contactPoint": {
@@ -108,153 +111,143 @@
   </script>
 </head>
 <body>
+  <a href="#app-content" class="skip-link">Skip to main content</a>
 
-  <!-- Top Contact Bar -->
+  <!-- Slim Light Top Utility Bar -->
   <div class="top-bar" id="top-bar-id">
     <div class="container top-bar-flex">
       <div class="top-bar-info">
-        <span class="info-item"><i data-lucide="map-pin"></i> 31c Atkinson Avenue, Ōtāhuhu, Auckland</span>
-        <span class="info-item"><i data-lucide="clock"></i> Mon-Fri: 8AM-5PM | Sat: By Appointment</span>
+        <span class="info-item info-address-full">
+          <i data-lucide="map-pin" aria-hidden="true"></i>
+          <span>31c Atkinson Avenue, Ōtāhuhu, Auckland</span>
+        </span>
+        <span class="info-item info-address-short">
+          <i data-lucide="map-pin" aria-hidden="true"></i>
+          <span>Ōtāhuhu, Auckland</span>
+        </span>
+        <span class="info-item info-hours">
+          <i data-lucide="clock" aria-hidden="true"></i>
+          <span>Mon–Fri 8:00 AM – 5:00 PM · Sat: By Appointment</span>
+        </span>
       </div>
       <div class="top-bar-contact">
-        <a href="tel:+642102583793" class="phone-link"><i data-lucide="phone"></i> 021 0258 3793</a>
+        <a href="tel:+642102583793" class="top-phone-link">
+          <i data-lucide="phone" aria-hidden="true"></i>
+          <span>021 0258 3793</span>
+        </a>
       </div>
     </div>
   </div>
 
-  <!-- Header / Navigation (Upgraded modern layout) -->
+  <!-- Main Sticky Header -->
   <header class="main-header" id="main-header-id">
     <div class="container header-flex">
-      <a href="/" class="logo" id="logo-id">
-        DIESEL<span class="accent-text">DRIVE</span>
+      <a href="/" class="logo" id="logo-id" aria-label="Diesel Drive Home">
+        DIESEL<span class="logo-accent">DRIVE</span>
       </a>
-      
-      <!-- Desktop Nav Links -->
-      <nav class="desktop-nav" id="desktop-nav-id">
-        <a href="/" class="nav-link" id="nav-home-id" title="Diesel Drive Home Page">Home</a>
-        <a href="/services" class="nav-link" id="nav-services-id" title="Specialist Mechanical Services">Services</a>
-        <a href="/tuning" class="nav-link" id="nav-tuning-id" title="Performance ECU Remapping & Tuning">Tuning</a>
-        <a href="/4x4" class="nav-link" id="nav-4x4-id" title="4WD Lift Kits & Off-road Upgrades">4x4 Specialist</a>
-        <a href="/contact" class="nav-link" id="nav-contact-id" title="Contact Us & Map Location">Contact</a>
-        <a href="/booking" class="btn btn-primary" id="nav-booking-id" title="Book Service"><i data-lucide="calendar"></i> Book Service</a>
+
+      <!-- Desktop 4-Link Navigation -->
+      <nav class="desktop-nav" id="desktop-nav-id" aria-label="Main navigation">
+        <a href="/" class="nav-link" id="nav-home-id">Home</a>
+        <a href="/services" class="nav-link" id="nav-services-id">Services</a>
+        <a href="/contact" class="nav-link" id="nav-contact-id">Contact</a>
+        <a href="/booking" class="btn btn-primary" id="nav-booking-id">Book Now</a>
       </nav>
 
-      <!-- Mobile Toggle Button -->
-      <button class="mobile-menu-btn" id="mobile-menu-btn-id" aria-label="Toggle Navigation Menu">
-        <i data-lucide="menu" id="menu-icon-id"></i>
+      <!-- Mobile Menu Toggle -->
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobile-menu-btn-id"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-id"
+      >
+        <i data-lucide="menu" id="menu-icon-id" aria-hidden="true"></i>
       </button>
     </div>
-    
+
     <!-- Mobile Navigation Drawer -->
-    <div class="mobile-nav" id="mobile-nav-id">
-      <a href="/" class="mobile-nav-link" id="mob-nav-home-id" title="Home Page">Home</a>
-      <a href="/services" class="mobile-nav-link" id="mob-nav-services-id" title="Specialist Services">Services</a>
-      <a href="/tuning" class="mobile-nav-link" id="mob-nav-tuning-id" title="Performance ECU Tuning">Tuning</a>
-      <a href="/4x4" class="mobile-nav-link" id="mob-nav-4x4-id" title="4x4 Lift Kits & Upgrades">4x4 Specialist</a>
-      <a href="/contact" class="mobile-nav-link" id="mob-nav-contact-id" title="Contact Details">Contact</a>
-      <a href="/booking" class="btn btn-primary btn-block" id="mob-nav-booking-id" title="Book Service"><i data-lucide="calendar"></i> Book Service</a>
-    </div>
+    <nav class="mobile-nav" id="mobile-nav-id" aria-label="Mobile navigation">
+      <div class="container mobile-nav-inner">
+        <a href="/" class="mobile-nav-link" id="mob-nav-home-id">Home</a>
+        <a href="/services" class="mobile-nav-link" id="mob-nav-services-id">Services</a>
+        <a href="/contact" class="mobile-nav-link" id="mob-nav-contact-id">Contact</a>
+        <div class="mobile-nav-actions">
+          <a href="/booking" class="btn btn-primary btn-block" id="mob-nav-booking-id">Book Now</a>
+          <a href="tel:+642102583793" class="btn btn-secondary btn-block">
+            <i data-lucide="phone" aria-hidden="true"></i>
+            <span>Call 021 0258 3793</span>
+          </a>
+        </div>
+      </div>
+    </nav>
   </header>
 
-  <!-- Page Content Shell -->
-  <main id="app-content">
-    <div class="loader-container">
+  <!-- Main SPA Mount -->
+  <main id="app-content" tabindex="-1">
+    <div class="loader-container" aria-busy="true" aria-label="Loading page">
       <div class="loader"></div>
     </div>
   </main>
 
-  <!-- Footer -->
+  <!-- Clean 3-Column Light Footer -->
   <footer class="main-footer" id="main-footer-id">
     <div class="container footer-grid">
-      
-      <!-- Brand & Summary Description -->
-      <div class="footer-col brand-col">
-        <h3 class="footer-logo">DIESEL<span class="accent-text">DRIVE</span></h3>
+      <div class="footer-col">
+        <a href="/" class="logo footer-logo" aria-label="Diesel Drive Home">
+          DIESEL<span class="logo-accent">DRIVE</span>
+        </a>
         <p class="footer-desc">
-          Auckland's trusted diesel and SUV specialists since 1991. We deliver dealer-level diagnostics, expert repairs, and custom performance tuning for cars, 4x4s, and commercial fleets.
+          Auckland diesel repair and complete engine rebuild specialists for Toyota Hilux, Toyota HiAce, and Ford Ranger since 1991.
         </p>
-        <div class="social-links">
-          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Diesel Drive Facebook Page"><i data-lucide="facebook"></i></a>
-          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="Diesel Drive YouTube Channel"><i data-lucide="youtube"></i></a>
-          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Diesel Drive Instagram Page"><i data-lucide="instagram"></i></a>
-        </div>
       </div>
-      
-      <!-- Quick Navigation links -->
-      <div class="footer-col links-col">
-        <h4 class="footer-heading">Navigation</h4>
-        <ul class="footer-links-list">
-          <li><a href="/" title="Home Page">Home Page</a></li>
-          <li><a href="/services" title="Our Services">Specialist Services</a></li>
-          <li><a href="/tuning" title="ECU Remapping Details">Performance Tuning</a></li>
-          <li><a href="/4x4" title="4x4 Lift Kits and Diffs">4x4 Upgrades</a></li>
-          <li><a href="/contact" title="Get in touch with us">Contact Us</a></li>
-          <li><a href="/booking" title="Schedule booking online">Online Booking</a></li>
-          <li><a href="/admin-login" title="Owner Administration Gate">Owner Portal</a></li>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Navigation</h2>
+        <ul class="footer-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/booking">Book Now</a></li>
+          <li><a href="/admin-login" class="footer-portal-link">Owner Portal</a></li>
         </ul>
       </div>
 
-      <!-- Services Category descriptive anchors -->
-      <div class="footer-col services-col">
-        <h4 class="footer-heading">Our Services</h4>
-        <ul class="footer-links-list">
-          <li><a href="/services" title="Diesel Engine Diagnostic Scan">Diagnostics & Tuning</a></li>
-          <li><a href="/services" title="4WD and SUV Suspension Repairs">4WD & SUV Repairs</a></li>
-          <li><a href="/services" title="Diesel Engine Complete Rebuild">Engine Rebuilds</a></li>
-          <li><a href="/services" title="Routine Lubrication Service">Routine Servicing</a></li>
-          <li><a href="/services" title="Commercial Truck and Van Maintenance">Commercial Fleet Care</a></li>
-        </ul>
-      </div>
-
-      <!-- Contact details with structured layout -->
-      <div class="footer-col contact-col">
-        <h4 class="footer-heading">Contact Info</h4>
+      <div class="footer-col">
+        <h2 class="footer-heading">Workshop Info</h2>
         <ul class="footer-contact-list">
           <li>
-            <i data-lucide="map-pin" class="footer-icon"></i>
-            <span>31c Atkinson Avenue,<br>Ōtāhuhu, Auckland, 1062, NZ</span>
+            <i data-lucide="map-pin" aria-hidden="true"></i>
+            <span>31c Atkinson Avenue, Ōtāhuhu, Auckland 1062, NZ</span>
           </li>
           <li>
-            <i data-lucide="phone" class="footer-icon"></i>
-            <a href="tel:+642102583793" title="Call Diesel Drive Office">021 0258 3793</a>
+            <i data-lucide="phone" aria-hidden="true"></i>
+            <a href="tel:+642102583793">021 0258 3793</a>
           </li>
           <li>
-            <i data-lucide="mail" class="footer-icon"></i>
-            <a href="mailto:z.ali0067@gmail.com" title="Email Diesel Drive Office">z.ali0067@gmail.com</a>
+            <i data-lucide="mail" aria-hidden="true"></i>
+            <a href="mailto:z.ali0067@gmail.com">z.ali0067@gmail.com</a>
           </li>
           <li>
-            <i data-lucide="calendar" class="footer-icon"></i>
-            <span>Mon-Fri: 8:00 AM - 5:00 PM<br>Saturday: By Appointment</span>
+            <i data-lucide="clock" aria-hidden="true"></i>
+            <span>Mon–Fri 8:00 AM – 5:00 PM · Sat: By Appointment</span>
           </li>
         </ul>
       </div>
-      
     </div>
 
-    <!-- Footer Bottom Copyright & Policies -->
     <div class="footer-bottom">
-      <div class="container bottom-flex">
-        <p class="copyright-text">&copy; <span id="copyright-year">2026</span> Diesel Drive. All rights reserved.</p>
-        <div class="bottom-links">
-          <a href="/" title="Privacy Policy statement">Privacy Policy</a>
-          <a href="/" title="Terms of Service terms">Terms of Service</a>
-          <a href="/" title="Website Map sitemap">Sitemap</a>
-        </div>
+      <div class="container">
+        <p class="copyright-text">&copy; <span id="copyright-year">2026</span> Diesel Drive Auckland. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
-  <!-- Floating Quick Conversion CTA -->
-  <a href="/booking" class="floating-quick-cta" title="Instant Service Booking">
-    <div class="floating-pulse-dot"></div>
-    <i data-lucide="calendar"></i>
-    <span>Book Online / 021 0258 3793</span>
-  </a>
+  <!-- Accessible Toast Container -->
+  <div class="toast-container" id="toast-container-id" aria-live="polite" aria-atomic="true"></div>
 
-  <!-- Toast alerts -->
-  <div class="toast-container" id="toast-container-id"></div>
-
-  <!-- Main Application Script -->
-  <script src="app.js?v=2.4"></script>
+  <!-- Application Script -->
+  <script src="app.js?v=3.0"></script>
 </body>
 </html>

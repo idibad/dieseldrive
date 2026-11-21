@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>404 - Page Not Found | Diesel Drive Auckland</title>
-  
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="/images/service_diagnostics.png">
-  
-  <!-- Google Fonts -->
+  <title>Page Not Found | Diesel Drive Auckland</title>
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2318181B'/%3E%3Cpath d='M18 16h15c10 0 17 6.8 17 16s-7 16-17 16H18V16zm9 8v16h6c5 0 8-3.1 8-8s-3-8-8-8h-6z' fill='%23FF6B00'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts (Trimmed to Inter 400/700 & Montserrat 700) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  
-  <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/style.css?v=3.0">
 
   <script type="text/javascript">
     // Single Page Apps for GitHub Pages
@@ -34,99 +34,31 @@
   </script>
 </head>
 <body>
-  <!-- Standalone Header for 404 -->
   <header class="main-header">
     <div class="container header-flex">
-      <a href="/" class="logo">
-        DIESEL<span class="accent-text">DRIVE</span>
+      <a href="/" class="logo" aria-label="Diesel Drive Home">
+        DIESEL<span class="logo-accent">DRIVE</span>
       </a>
-      <nav class="desktop-nav">
+      <nav class="desktop-nav" aria-label="Main navigation">
         <a href="/" class="nav-link">Home</a>
         <a href="/services" class="nav-link">Services</a>
-        <a href="/tuning" class="nav-link">Tuning</a>
-        <a href="/4x4" class="nav-link">4x4 Specialist</a>
         <a href="/contact" class="nav-link">Contact</a>
-        <a href="/booking" class="btn btn-primary">Book Service</a>
+        <a href="/booking" class="btn btn-primary">Book Now</a>
       </nav>
     </div>
   </header>
 
-  <!-- 404 View Body -->
-  <main>
-    <div class="not-found-wrapper">
-      <div class="container not-found-container">
-        
-        <div class="not-found-badge">
-          <span>DIAGNOSTIC FAULT: 0x404_PAGE_NOT_FOUND</span>
-        </div>
-
-        <div class="not-found-code-display">
-          <span class="not-found-digits">4<span class="accent-text">0</span>4</span>
-        </div>
-
-        <h1 class="not-found-title">Engine Stall &bull; Route Not Found</h1>
-
-        <p class="not-found-desc">
-          Looks like you've gone off-grid. The mechanical spec sheet, diagnostic tool, or page you were trying to access doesn't exist, has been relocated, or is undergoing workshop maintenance.
-        </p>
-
-        <div class="not-found-actions">
-          <a href="/" class="btn btn-primary" title="Return to Homepage">
-            Return to Homepage
-          </a>
-          <a href="/services" class="btn btn-secondary" title="Explore Workshop Services">
-            Specialist Services
-          </a>
-          <a href="/booking" class="btn btn-secondary" title="Book Online">
-            Book Online
-          </a>
-          <a href="/contact" class="btn btn-outline-primary" title="Contact Us">
-            Contact Workshop
-          </a>
-        </div>
-
-        <div class="not-found-card glass-card">
-          <h3 class="not-found-card-title">Quick Navigation Directory</h3>
-          <div class="not-found-links-grid">
-            <a href="/" class="not-found-link-item">
-              <div>
-                <strong>Home</strong>
-                <small>Workshop overview & verified reviews</small>
-              </div>
-            </a>
-            <a href="/services" class="not-found-link-item">
-              <div>
-                <strong>Diagnostics & Rebuilds</strong>
-                <small>Dealer-level mechanical repairs</small>
-              </div>
-            </a>
-            <a href="/tuning" class="not-found-link-item">
-              <div>
-                <strong>ECU Remapping & Tuning</strong>
-                <small>Dyno profiles, towing & torque</small>
-              </div>
-            </a>
-            <a href="/4x4" class="not-found-link-item">
-              <div>
-                <strong>4x4 Specialist Upgrades</strong>
-                <small>Lift kits, diffs & off-road mud gear</small>
-              </div>
-            </a>
-            <a href="/booking" class="not-found-link-item">
-              <div>
-                <strong>Online Booking</strong>
-                <small>Reserve your workshop slot</small>
-              </div>
-            </a>
-            <a href="/contact" class="not-found-link-item">
-              <div>
-                <strong>Workshop Location</strong>
-                <small>31c Atkinson Ave, Otahuhu</small>
-              </div>
-            </a>
-          </div>
-        </div>
-
+  <main class="not-found-section">
+    <div class="container not-found-container">
+      <p class="eyebrow">ERROR 404</p>
+      <p class="not-found-code" aria-hidden="true">404</p>
+      <h1 class="page-title">Page Not Found</h1>
+      <p class="not-found-copy">
+        The page you are looking for could not be found. Return to the home page or book a diesel service online.
+      </p>
+      <div class="btn-group btn-group-center">
+        <a href="/" class="btn btn-primary">Return Home</a>
+        <a href="/booking" class="btn btn-secondary">Book a Service</a>
       </div>
     </div>
   </main>

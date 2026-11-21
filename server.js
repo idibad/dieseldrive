@@ -77,11 +77,9 @@ function initDatabase() {
     db.get("SELECT COUNT(*) AS count FROM reviews", (err, row) => {
       if (row && row.count === 0) {
         const stmt = db.prepare("INSERT INTO reviews (name, vehicle, rating, quote, avatar, category) VALUES (?, ?, ?, ?, ?, ?)");
-        stmt.run("Peter Wilson", "Nissan Patrol 4WD", 5, "Diesel Drive has serviced my fleet vehicles for over 10 years. They're consistently professional and their knowledge of diesels is unmatched in Auckland.", "https://randomuser.me/api/portraits/men/32.jpg", "4wd");
-        stmt.run("Sarah Thompson", "Toyota Hilux SUV", 5, "After struggling with my Hilux for months, Diesel Drive diagnosed and fixed the issue on the first visit. Their prices are fair and service is excellent.", "https://randomuser.me/api/portraits/women/44.jpg", "suv");
-        stmt.run("Marcus Brody", "Ford Transit Fleet Van", 5, "Our courier fleet has been serviced here for 5 years. Downtime has decreased by 30%. Priority booking slots keep our vans moving.", "https://randomuser.me/api/portraits/men/45.jpg", "fleet");
-        stmt.run("Michael Chen", "Mitsubishi Pajero 4x4", 5, "As someone who knows nothing about engines, I appreciate that Diesel takes the time to explain issues clearly. My Pajero runs better than it has in years.", "https://randomuser.me/api/portraits/men/67.jpg", "4wd");
-        stmt.run("Devon Reynolds", "Isuzu D-Max ECU Tuned", 5, "Amazing ECU mapping! Gained significant torque for towing my boat. The fuel economy on the highway improved by nearly 1.5L/100km.", "https://randomuser.me/api/portraits/men/82.jpg", "tuning");
+        stmt.run("Sarah Thompson", "Toyota Hilux", 5, "After struggling with injector and smoke issues on my Hilux for months, Diesel Drive diagnosed and repaired it cleanly on the first visit. Straightforward advice and fair pricing.", null, "hilux");
+        stmt.run("Marcus Brody", "Toyota HiAce Van", 5, "They completed a full engine rebuild on our work HiAce van and got us back on the road reliably. Clean workshop, honest communication, and zero surprises.", null, "hiace");
+        stmt.run("Peter Wilson", "Ford Ranger", 5, "Been bringing our Ford Ranger and commercial HiAce vans to Diesel Drive in Otahuhu for years. Always dependable diesel repair work done right the first time.", null, "ranger");
         stmt.finalize();
         console.log("Database pre-populated with default customer reviews.");
       }
@@ -94,8 +92,8 @@ function initDatabase() {
           INSERT INTO bookings (firstName, lastName, email, phone, vehicleMake, vehicleModel, vehicleYear, serviceType, preferredDate, preferredTime, additionalNotes, attachedFileName, status) 
           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         `);
-        stmt.run("John", "Miller", "john.miller@example.com", "021 998 8871", "Toyota", "Land Cruiser", 2018, "Performance Upgrade", "2026-08-20", "Morning (8:00 AM - 12:00 PM)", "ECU mapping stage 1 with custom dyno analysis.", "dyno_log.txt", "Confirmed");
-        stmt.run("Sarah", "Connor", "sarah.c@skynet.org", "022 123 4567", "Nissan", "Patrol", 2021, "Repair", "2026-08-22", "Afternoon (12:00 PM - 5:00 PM)", "Rear differential lock check and hub locking gear overhaul.", null, "Pending");
+        stmt.run("John", "Miller", "john.miller@example.com", "021 998 8871", "Toyota", "Hilux", 2019, "Diesel Repair", "2026-11-26", "Morning (8:00 AM - 12:00 PM)", "Cold-start roughness and fuel injector check.", null, "Confirmed");
+        stmt.run("David", "Patel", "david.patel@example.com", "022 123 4567", "Toyota", "HiAce", 2017, "Complete Engine Rebuild", "2026-11-28", "Afternoon (12:00 PM - 5:00 PM)", "Engine overheating and loss of compression — requesting rebuild quote.", null, "Pending");
         stmt.finalize();
         console.log("Database pre-populated with default owner bookings.");
       }
@@ -372,8 +370,8 @@ app.post('/api/invites', (req, res) => {
   });
 });
 
-// SPA Fallback for HTML5 History API Routing (when accessed directly via Express)
-app.get('*', (req, res) => {
+// SPA Fallback for HTML5 History API Routing (Express 5 compatible)
+app.use((req, res) => {
   if (req.path.startsWith('/api/')) {
     return res.status(404).json({ error: 'Endpoint not found' });
   }
