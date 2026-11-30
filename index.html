@@ -1,83 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-NZ">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- GitHub Pages SPA Redirect Decoder (Restores clean URL from 404.html redirect) -->
-  <script type="text/javascript">
-    (function(l) {
-      if (l.search && (
-        l.search[1] === '/' ||
-        l.search.indexOf('?admin-login') === 0 ||
-        l.search.indexOf('?services') === 0 ||
-        l.search.indexOf('?tuning') === 0 ||
-        l.search.indexOf('?4x4') === 0 ||
-        l.search.indexOf('?contact') === 0 ||
-        l.search.indexOf('?booking') === 0 ||
-        l.search.indexOf('?admin') === 0 ||
-        l.search.indexOf('?submit-review') === 0
-      )) {
-        var rawQuery = l.search.slice(1);
-        if (rawQuery.charAt(0) !== '/') rawQuery = '/' + rawQuery;
-        var decoded = rawQuery.split('&').map(function(s) {
-          return s.replace(/~and~/g, '&');
-        }).join('?');
-        var basePath = l.pathname.endsWith('/') ? l.pathname.slice(0, -1) : l.pathname;
-        window.history.replaceState(null, null, basePath + decoded + l.hash);
-      }
-    }(window.location));
-  </script>
-
-  <title>Diesel Drive Auckland | Diesel Repair &amp; Complete Engine Rebuilds</title>
-
-  <!-- SEO Meta Tags -->
-  <meta name="description" content="Trusted Auckland diesel mechanics specialising in diesel repair and complete engine rebuilds for Toyota Hilux, Toyota HiAce, and Ford Ranger in Ōtāhuhu since 1991.">
-  <meta name="keywords" content="diesel mechanic Auckland, diesel repair Otahuhu, complete engine rebuild Auckland, Toyota Hilux mechanic, Toyota HiAce diesel repair, Ford Ranger engine rebuild">
-  <meta name="author" content="Diesel Drive">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Diesel Drive Auckland | Diesel Repair &amp; Complete Engine Rebuilds">
-  <meta property="og:description" content="Diesel repair and complete engine rebuild specialists for Toyota Hilux, Toyota HiAce, and Ford Ranger in Ōtāhuhu, Auckland since 1991.">
+  <title>4x4 Repairs and Engine Repairs Auckland | Diesel Drive Ōtāhuhu</title>
+  <meta name="description" content="4x4 repairs and engine repairs in Ōtāhuhu, Auckland. Diffs, clutches, suspension, engine diagnostics and engine rebuilds for utes and 4WDs. Call 021 0258 3793.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.dieseldrive.co.nz/">
+  <meta property="og:site_name" content="Diesel Drive">
+  <meta property="og:locale" content="en_NZ">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://dieseldrive.co.nz">
-  <meta property="og:image" content="https://dieseldrive.co.nz/images/hero-hilux-workshop.png">
-
-  <!-- Canonical Link -->
-  <link rel="canonical" href="https://dieseldrive.co.nz">
-
-  <!-- Inline SVG Favicon (#18181B ground with #FF6B00 geometric D mark) -->
+  <meta property="og:title" content="4x4 Repairs and Engine Repairs Auckland | Diesel Drive Ōtāhuhu">
+  <meta property="og:description" content="4x4 repairs and engine repairs in Ōtāhuhu, Auckland. Diffs, clutches, suspension, engine diagnostics and engine rebuilds for utes and 4WDs. Call 021 0258 3793.">
+  <meta property="og:url" content="https://www.dieseldrive.co.nz/">
+  <meta property="og:image" content="https://www.dieseldrive.co.nz/images/hero-hilux-workshop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="4x4 Repairs and Engine Repairs Auckland | Diesel Drive Ōtāhuhu">
+  <meta name="twitter:description" content="4x4 repairs and engine repairs in Ōtāhuhu, Auckland. Diffs, clutches, suspension, engine diagnostics and engine rebuilds for utes and 4WDs. Call 021 0258 3793.">
+  <meta name="twitter:image" content="https://www.dieseldrive.co.nz/images/hero-hilux-workshop.png">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2318181B'/%3E%3Cpath d='M18 16h15c10 0 17 6.8 17 16s-7 16-17 16H18V16zm9 8v16h6c5 0 8-3.1 8-8s-3-8-8-8h-6z' fill='%23FF6B00'/%3E%3C/svg%3E">
-
-  <!-- Google Fonts (Trimmed to Inter 400/700 & Montserrat 700) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
-
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=3.0">
-
-  <!-- Lucide Icons (Pinned CDN) -->
-  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
-
-  <!-- JSON-LD LocalBusiness Structured Data -->
+  <link rel="stylesheet" href="/style.css?v=4.1">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "AutoRepair",
+      "@id": "https://www.dieseldrive.co.nz/#autorepair",
       "name": "Diesel Drive",
-      "image": [
-        "https://dieseldrive.co.nz/images/hero-hilux-workshop.png",
-        "https://dieseldrive.co.nz/images/service-engine-rebuild.png"
-      ],
-      "@id": "https://dieseldrive.co.nz/contact",
-      "url": "https://dieseldrive.co.nz",
+      "url": "https://www.dieseldrive.co.nz/",
+      "image": "https://www.dieseldrive.co.nz/images/hero-hilux-workshop.png",
       "telephone": "+642102583793",
-      "priceRange": "$$",
+      "email": "z.ali0067@gmail.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "31c Atkinson Avenue",
-        "addressLocality": "Otahuhu",
+        "addressLocality": "Ōtāhuhu",
         "addressRegion": "Auckland",
         "postalCode": "1062",
         "addressCountry": "NZ"
@@ -87,6 +49,20 @@
         "latitude": -36.9447,
         "longitude": 174.8444
       },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Auckland"
+        },
+        {
+          "@type": "Place",
+          "name": "South Auckland"
+        },
+        {
+          "@type": "Place",
+          "name": "Ōtāhuhu"
+        }
+      ],
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
@@ -105,21 +81,116 @@
         "@type": "ContactPoint",
         "telephone": "+642102583793",
         "contactType": "customer service",
-        "email": "z.ali0067@gmail.com"
+        "email": "z.ali0067@gmail.com",
+        "areaServed": "NZ",
+        "availableLanguage": "en-NZ"
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "4x4 Repairs",
+            "serviceType": "4x4 repairs",
+            "url": "https://www.dieseldrive.co.nz/4x4-repairs/",
+            "description": "Differential repairs, clutch replacement, suspension repairs, hubs, bearings, driveshafts and 4WD engine faults for utes and 4WDs in Auckland."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Engine Repairs",
+            "serviceType": "Engine repair",
+            "url": "https://www.dieseldrive.co.nz/engine-repairs/",
+            "description": "Engine diagnostics, diesel and petrol engine repairs, overheating and cooling repairs, and complete engine rebuilds in Auckland."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.dieseldrive.co.nz/#website",
+      "url": "https://www.dieseldrive.co.nz/",
+      "name": "Diesel Drive",
+      "inLanguage": "en-NZ",
+      "publisher": {
+        "@id": "https://www.dieseldrive.co.nz/#autorepair"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.dieseldrive.co.nz/#webpage",
+      "url": "https://www.dieseldrive.co.nz/",
+      "name": "4x4 Repairs and Engine Repairs Auckland | Diesel Drive Ōtāhuhu",
+      "description": "4x4 repairs and engine repairs in Ōtāhuhu, Auckland. Diffs, clutches, suspension, engine diagnostics and engine rebuilds for utes and 4WDs. Call 021 0258 3793.",
+      "inLanguage": "en-NZ",
+      "isPartOf": {
+        "@id": "https://www.dieseldrive.co.nz/#website"
+      },
+      "about": {
+        "@id": "https://www.dieseldrive.co.nz/#autorepair"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.dieseldrive.co.nz/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Diesel Drive specialise in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "4x4 repairs and engine repairs. That covers 4WD driveline, clutch and suspension work, and engine diagnostics, repairs and rebuilds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you repair petrol engines as well as diesel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Diesel engines in utes and 4WDs are most of our work, and we also repair petrol engines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you tell me if my engine needs a rebuild?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We test before deciding. Smoke, power loss and knocking can come from causes other than a worn engine, so we confirm the fault first. See engine rebuilds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Diesel Drive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "31c Atkinson Avenue, Ōtāhuhu, Auckland 1062, in South Auckland."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 021 0258 3793, or send a request through our booking page. We'll contact you to confirm a time."
+          }
+        }
+      ]
     }
+  ]
+}
   </script>
 </head>
 <body>
-  <a href="#app-content" class="skip-link">Skip to main content</a>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Slim Light Top Utility Bar -->
   <div class="top-bar" id="top-bar-id">
     <div class="container top-bar-flex">
       <div class="top-bar-info">
         <span class="info-item info-address-full">
           <i data-lucide="map-pin" aria-hidden="true"></i>
-          <span>31c Atkinson Avenue, Ōtāhuhu, Auckland</span>
+          <span>31c Atkinson Avenue, Ōtāhuhu, Auckland 1062</span>
         </span>
         <span class="info-item info-address-short">
           <i data-lucide="map-pin" aria-hidden="true"></i>
@@ -139,22 +210,21 @@
     </div>
   </div>
 
-  <!-- Main Sticky Header -->
   <header class="main-header" id="main-header-id">
     <div class="container header-flex">
       <a href="/" class="logo" id="logo-id" aria-label="Diesel Drive Home">
         DIESEL<span class="logo-accent">DRIVE</span>
       </a>
 
-      <!-- Desktop 4-Link Navigation -->
       <nav class="desktop-nav" id="desktop-nav-id" aria-label="Main navigation">
-        <a href="/" class="nav-link" id="nav-home-id">Home</a>
-        <a href="/services" class="nav-link" id="nav-services-id">Services</a>
-        <a href="/contact" class="nav-link" id="nav-contact-id">Contact</a>
-        <a href="/booking" class="btn btn-primary" id="nav-booking-id">Book Now</a>
+        <a href="/4x4-repairs/" class="nav-link">4x4 Repairs</a>
+        <a href="/engine-repairs/" class="nav-link">Engine Repairs</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/about/" class="nav-link">About</a>
+        <a href="/contact/" class="nav-link">Contact</a>
+        <a href="/booking/" class="btn btn-primary" id="nav-booking-id">Book Now</a>
       </nav>
 
-      <!-- Mobile Menu Toggle -->
       <button
         type="button"
         class="mobile-menu-btn"
@@ -167,14 +237,15 @@
       </button>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
     <nav class="mobile-nav" id="mobile-nav-id" aria-label="Mobile navigation">
       <div class="container mobile-nav-inner">
-        <a href="/" class="mobile-nav-link" id="mob-nav-home-id">Home</a>
-        <a href="/services" class="mobile-nav-link" id="mob-nav-services-id">Services</a>
-        <a href="/contact" class="mobile-nav-link" id="mob-nav-contact-id">Contact</a>
+        <a href="/4x4-repairs/" class="mobile-nav-link">4x4 Repairs</a>
+        <a href="/engine-repairs/" class="mobile-nav-link">Engine Repairs</a>
+        <a href="/guides/" class="mobile-nav-link">Guides</a>
+        <a href="/about/" class="mobile-nav-link">About</a>
+        <a href="/contact/" class="mobile-nav-link">Contact</a>
         <div class="mobile-nav-actions">
-          <a href="/booking" class="btn btn-primary btn-block" id="mob-nav-booking-id">Book Now</a>
+          <a href="/booking/" class="btn btn-primary btn-block" id="mob-nav-booking-id">Book Now</a>
           <a href="tel:+642102583793" class="btn btn-secondary btn-block">
             <i data-lucide="phone" aria-hidden="true"></i>
             <span>Call 021 0258 3793</span>
@@ -184,42 +255,260 @@
     </nav>
   </header>
 
-  <!-- Main SPA Mount -->
-  <main id="app-content" tabindex="-1">
-    <div class="loader-container" aria-busy="true" aria-label="Loading page">
-      <div class="loader"></div>
-    </div>
+  <main id="main-content" tabindex="-1">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">ŌTĀHUHU, SOUTH AUCKLAND</span>
+          <h1>4x4 Repairs and Engine Repairs in Auckland</h1>
+          <p class="hero-lead">Diesel Drive is a 4x4 and engine repair workshop at 31c Atkinson Avenue, Ōtāhuhu. We fix 4WDs and utes that have driveline, suspension or clutch problems, and we diagnose, repair and rebuild diesel and petrol engines.</p>
+          <p class="form-helper"><strong>Call 021 0258 3793</strong> or <strong>book online</strong>. Open Monday to Friday, 8:00 AM to 5:00 PM. Saturdays by appointment.</p>
+          <div class="btn-group">
+            <a href="/booking/" class="btn btn-primary">Book Online</a>
+            <a href="tel:+642102583793" class="btn btn-secondary">
+              <i data-lucide="phone" aria-hidden="true"></i>
+              <span>Call 021 0258 3793</span>
+            </a>
+          </div>
+          <div class="hero-trust-row">
+            <div class="trust-item">
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <span>31c Atkinson Ave, Ōtāhuhu</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="clock" aria-hidden="true"></i>
+              <span>Mon–Fri 8:00 AM – 5:00 PM</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="search-check" aria-hidden="true"></i>
+              <span>Testing Before Parts</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="/images/hero-hilux-workshop.png"
+            alt="Illustration of a 4WD ute in a repair workshop for 4x4 and engine repairs at Diesel Drive in Ōtāhuhu, Auckland"
+            width="1200"
+            height="750"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-secondary">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">TWO SPECIALIST SERVICES</span>
+          <h2 class="section-title">What we do</h2>
+        </div>
+        <div class="services-grid-2">
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon-badge" aria-hidden="true">
+                <i data-lucide="compass"></i>
+              </div>
+              <h3>4x4 repairs</h3>
+              <p>Diffs, clutches, suspension, hubs and bearings, and the faults that come from towing, carrying loads and going off-road. We work on Hilux, Land Cruiser, Prado, Ranger, Pajero, Patrol, Navara, Triton and D-Max.</p>
+            </div>
+            <a href="/4x4-repairs/" class="inline-action-link">
+              <span>See 4x4 repairs</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon-badge" aria-hidden="true">
+                <i data-lucide="wrench"></i>
+              </div>
+              <h3>Engine repairs</h3>
+              <p>Engine diagnostics, loss of power, smoke, hard starting, overheating and oil or coolant problems, through to complete engine rebuilds. Diesel engines are our main work, and we repair petrol engines too.</p>
+            </div>
+            <a href="/engine-repairs/" class="inline-action-link">
+              <span>See engine repairs</span>
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-primary">
+      <div class="content-wrap">
+        <div class="prose">
+          <h2>Why 4x4s and engines go together</h2>
+          <p>Most 4WDs on New Zealand roads are diesel utes and wagons that tow, carry loads or leave the seal. That work is hard on the driveline and hard on the engine. A tired clutch, a noisy diff and an engine losing power often turn up on the same vehicle, and having one workshop look at all of it saves you a second trip and a second opinion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-secondary">
+      <div class="content-wrap">
+        <div class="prose">
+          <h2>Engine rebuilds for 4WDs and utes</h2>
+          <p>When an engine is worn or has failed in an otherwise good 4WD, a rebuild can be worth more than replacing the vehicle. We strip and inspect the engine, have machining done by engineering partners, and rebuild it to specification. We confirm the fault first, then explain whether a rebuild or a replacement engine makes more sense. <a href="/engine-repairs/engine-rebuilds/"><strong>Engine rebuilds</strong></a> · <a href="/guides/engine-rebuild-vs-replacement/"><strong>Rebuild or replace?</strong></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-primary">
+      <div class="content-wrap">
+        <div class="prose">
+          <h2>4WDs we work on</h2>
+          <ul class="vehicle-links-grid">
+  <li><a href="/4x4-repairs/toyota-hilux/" class="vehicle-link-card"><span>Toyota Hilux</span><i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+  <li><a href="/4x4-repairs/toyota-land-cruiser/" class="vehicle-link-card"><span>Toyota Land Cruiser</span><i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+  <li><a href="/4x4-repairs/toyota-prado/" class="vehicle-link-card"><span>Toyota Prado</span><i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+  <li><a href="/4x4-repairs/ford-ranger/" class="vehicle-link-card"><span>Ford Ranger</span><i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+  <li><a href="/4x4-repairs/mitsubishi-pajero/" class="vehicle-link-card"><span>Mitsubishi Pajero</span><i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+  <li><a href="/4x4-repairs/nissan-patrol/" class="vehicle-link-card"><span>Nissan Patrol</span><i data-lucide="arrow-right" aria-hidden="true"></i></a></li>
+</ul>
+<p class="vehicle-other-note"><strong>Also serviced:</strong> Nissan Navara, Mitsubishi Triton, Isuzu D-Max and Mazda BT-50</p>
+<p>Driving something else? Call us and ask.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-secondary">
+      <div class="content-wrap">
+        <div class="prose">
+          <h2>How we work</h2>
+          <ul>
+  <li><strong>Testing before parts.</strong> A diff whine, a clutch shudder and a failing bearing can sound alike, and so can a blocked filter and a failing injector. We confirm the fault before recommending a repair.</li>
+  <li><strong>Options before work starts.</strong> We explain what we found and what it involves, and you decide.</li>
+  <li><strong>No surprises.</strong> If we find something beyond the agreed job, we contact you before going further.</li>
+  <li><strong>Close to South Auckland.</strong> Ōtāhuhu is a few minutes from Penrose, Māngere, Papatoetoe and Ōtara.</li>
+</ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-primary">
+      <div class="content-wrap">
+        <div class="prose">
+          <h2>How to book</h2>
+          <ol class="steps-list">
+  <li class="step-card"><span class="step-num" aria-hidden="true">1</span><div><strong>Get in touch.</strong> Call, or send your vehicle and the problem through the booking form.</div></li>
+  <li class="step-card"><span class="step-num" aria-hidden="true">2</span><div><strong>Confirm a time.</strong> We&#39;ll contact you to arrange it, usually by phone or WhatsApp.</div></li>
+  <li class="step-card"><span class="step-num" aria-hidden="true">3</span><div><strong>Inspection and testing.</strong> We check the vehicle and test where needed.</div></li>
+  <li class="step-card"><span class="step-num" aria-hidden="true">4</span><div><strong>Your decision.</strong> We explain the findings, the options and what each involves.</div></li>
+  <li class="step-card"><span class="step-num" aria-hidden="true">5</span><div><strong>The repair.</strong> Once you&#39;ve agreed, we do the work and tell you when it&#39;s ready.</div></li>
+</ol>
+        </div>
+      </div>
+    </section>
+
+<section class="section section-secondary">
+      <div class="content-wrap">
+        <div class="section-header">
+          <span class="eyebrow">ANSWERS</span>
+          <h2 class="section-title">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3 class="faq-question">What does Diesel Drive specialise in?</h3>
+            <p class="faq-answer">4x4 repairs and engine repairs. That covers 4WD driveline, clutch and suspension work, and engine diagnostics, repairs and rebuilds.</p>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-question">Do you repair petrol engines as well as diesel?</h3>
+            <p class="faq-answer">Yes. Diesel engines in utes and 4WDs are most of our work, and we also repair petrol engines.</p>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-question">Can you tell me if my engine needs a rebuild?</h3>
+            <p class="faq-answer">We test before deciding. Smoke, power loss and knocking can come from causes other than a worn engine, so we confirm the fault first. See <a href="/engine-repairs/engine-rebuilds/">engine rebuilds</a>.</p>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-question">Where is Diesel Drive?</h3>
+            <p class="faq-answer">31c Atkinson Avenue, Ōtāhuhu, Auckland 1062, in South Auckland.</p>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-question">How do I book?</h3>
+            <p class="faq-answer">Call 021 0258 3793, or send a request through our <a href="/booking/">booking page</a>. We&#39;ll contact you to confirm a time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<section class="section section-primary">
+      <div class="content-wrap">
+        <div class="section-header">
+          <span class="eyebrow">RELATED PAGES</span>
+          <h2 class="section-title">Related services and reading</h2>
+        </div>
+        <div class="related-grid">
+          <a href="/mechanic-otahuhu/" class="related-card">
+            <span class="related-card-title"><span>Ōtāhuhu local workshop</span><i data-lucide="arrow-right" aria-hidden="true"></i></span>
+            <span class="related-card-note">4x4 and engine repairs at 31c Atkinson Avenue, Ōtāhuhu</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+<section class="section section-secondary">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner-copy">
+            <h2>Book your 4WD or engine repair</h2>
+            <p class="cta-banner-text">Tell us what you drive and what it&#39;s doing.</p>
+          <p class="cta-banner-text"><a href="/booking/"><strong>Book online</strong></a> or <strong>call 021 0258 3793</strong></p>
+          <p class="cta-banner-text">Diesel Drive, 31c Atkinson Avenue, Ōtāhuhu, Auckland 1062. <a href="/contact/">Get directions</a></p>
+          </div>
+          <div class="btn-group">
+            <a href="/booking/" class="btn btn-primary">Book Online</a>
+            <a href="tel:+642102583793" class="btn btn-secondary">
+              <i data-lucide="phone" aria-hidden="true"></i>
+              <span>Call 021 0258 3793</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- Clean 3-Column Light Footer -->
   <footer class="main-footer" id="main-footer-id">
-    <div class="container footer-grid">
+    <div class="container footer-grid footer-grid-4">
       <div class="footer-col">
         <a href="/" class="logo footer-logo" aria-label="Diesel Drive Home">
           DIESEL<span class="logo-accent">DRIVE</span>
         </a>
         <p class="footer-desc">
-          Auckland diesel repair and complete engine rebuild specialists for Toyota Hilux, Toyota HiAce, and Ford Ranger since 1991.
+          4x4 repairs and engine repairs in Ōtāhuhu, South Auckland. Diffs, clutches, suspension, engine diagnostics, diesel and petrol repairs, and engine rebuilds.
         </p>
       </div>
 
       <div class="footer-col">
-        <h2 class="footer-heading">Navigation</h2>
+        <p class="footer-heading">Services</p>
         <ul class="footer-list">
-          <li><a href="/">Home</a></li>
-          <li><a href="/services">Services</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/booking">Book Now</a></li>
-          <li><a href="/admin-login" class="footer-portal-link">Owner Portal</a></li>
+          <li><a href="/4x4-repairs/">4x4 Repairs</a></li>
+          <li><a href="/4x4-repairs/differential-repairs/">4x4 Diff Repairs</a></li>
+          <li><a href="/4x4-repairs/clutch-replacement/">4x4 Clutch Replacement</a></li>
+          <li><a href="/4x4-repairs/suspension-repairs/">4x4 Suspension Repairs</a></li>
+          <li><a href="/engine-repairs/">Engine Repairs</a></li>
+          <li><a href="/engine-repairs/engine-rebuilds/">Engine Rebuilds</a></li>
+          <li><a href="/engine-repairs/diesel-engine-repairs/">Diesel Engine Repairs</a></li>
+          <li><a href="/engine-repairs/petrol-engine-repairs/">Petrol Engine Repairs</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h2 class="footer-heading">Workshop Info</h2>
+        <p class="footer-heading">Workshop</p>
+        <ul class="footer-list">
+          <li><a href="/mechanic-otahuhu/">Ōtāhuhu Workshop</a></li>
+          <li><a href="/guides/">4WD &amp; Engine Guides</a></li>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/contact/">Contact &amp; Directions</a></li>
+          <li><a href="/booking/">Book Online</a></li>
+          <li><a href="/admin-login/" class="footer-portal-link" rel="nofollow">Owner Portal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Contact Details</p>
         <ul class="footer-contact-list">
           <li>
             <i data-lucide="map-pin" aria-hidden="true"></i>
-            <span>31c Atkinson Avenue, Ōtāhuhu, Auckland 1062, NZ</span>
+            <span>31c Atkinson Avenue, Ōtāhuhu, Auckland 1062</span>
           </li>
           <li>
             <i data-lucide="phone" aria-hidden="true"></i>
@@ -239,15 +528,12 @@
 
     <div class="footer-bottom">
       <div class="container">
-        <p class="copyright-text">&copy; <span id="copyright-year">2026</span> Diesel Drive Auckland. All rights reserved.</p>
+        <p class="copyright-text">&copy; <span id="copyright-year">2026</span> Diesel Drive, Ōtāhuhu, Auckland. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
-  <!-- Accessible Toast Container -->
   <div class="toast-container" id="toast-container-id" aria-live="polite" aria-atomic="true"></div>
-
-  <!-- Application Script -->
-  <script src="app.js?v=3.0"></script>
+  <script src="/app.js?v=4.1" defer></script>
 </body>
 </html>

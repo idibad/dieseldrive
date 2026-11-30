@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /admin-login/
+Disallow: /submit-review/
+Disallow: /api/
+
+Sitemap: https://www.dieseldrive.co.nz/sitemap.xml

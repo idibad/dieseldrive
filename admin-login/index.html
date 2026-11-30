@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Portal Login | Diesel Drive</title>
+  <meta name="description" content="Authorized workshop owner sign-in for Diesel Drive Auckland.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2318181B'/%3E%3Cpath d='M18 16h15c10 0 17 6.8 17 16s-7 16-17 16H18V16zm9 8v16h6c5 0 8-3.1 8-8s-3-8-8-8h-6z' fill='%23FF6B00'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=4.1">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body class="standalone-auth-active" data-utility-route="/admin-login">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="top-bar" id="top-bar-id">
+    <div class="container top-bar-flex">
+      <div class="top-bar-info">
+        <span class="info-item info-address-full">
+          <i data-lucide="map-pin" aria-hidden="true"></i>
+          <span>31c Atkinson Avenue, Ōtāhuhu, Auckland 1062</span>
+        </span>
+        <span class="info-item info-address-short">
+          <i data-lucide="map-pin" aria-hidden="true"></i>
+          <span>Ōtāhuhu, Auckland</span>
+        </span>
+        <span class="info-item info-hours">
+          <i data-lucide="clock" aria-hidden="true"></i>
+          <span>Mon–Fri 8:00 AM – 5:00 PM · Sat: By Appointment</span>
+        </span>
+      </div>
+      <div class="top-bar-contact">
+        <a href="tel:+642102583793" class="top-phone-link">
+          <i data-lucide="phone" aria-hidden="true"></i>
+          <span>021 0258 3793</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header class="main-header" id="main-header-id">
+    <div class="container header-flex">
+      <a href="/" class="logo" id="logo-id" aria-label="Diesel Drive Home">
+        DIESEL<span class="logo-accent">DRIVE</span>
+      </a>
+
+      <nav class="desktop-nav" id="desktop-nav-id" aria-label="Main navigation">
+        <a href="/4x4-repairs/" class="nav-link">4x4 Repairs</a>
+        <a href="/engine-repairs/" class="nav-link">Engine Repairs</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/about/" class="nav-link">About</a>
+        <a href="/contact/" class="nav-link">Contact</a>
+        <a href="/booking/" class="btn btn-primary" id="nav-booking-id">Book Now</a>
+      </nav>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobile-menu-btn-id"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-id"
+      >
+        <i data-lucide="menu" id="menu-icon-id" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav-id" aria-label="Mobile navigation">
+      <div class="container mobile-nav-inner">
+        <a href="/4x4-repairs/" class="mobile-nav-link">4x4 Repairs</a>
+        <a href="/engine-repairs/" class="mobile-nav-link">Engine Repairs</a>
+        <a href="/guides/" class="mobile-nav-link">Guides</a>
+        <a href="/about/" class="mobile-nav-link">About</a>
+        <a href="/contact/" class="mobile-nav-link">Contact</a>
+        <div class="mobile-nav-actions">
+          <a href="/booking/" class="btn btn-primary btn-block" id="mob-nav-booking-id">Book Now</a>
+          <a href="tel:+642102583793" class="btn btn-secondary btn-block">
+            <i data-lucide="phone" aria-hidden="true"></i>
+            <span>Call 021 0258 3793</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="app-content" tabindex="-1">
+    <div class="loader-container" aria-busy="true" aria-label="Loading">
+      <div class="loader"></div>
+    </div>
+  </main>
+  <footer class="main-footer" id="main-footer-id">
+    <div class="container footer-grid footer-grid-4">
+      <div class="footer-col">
+        <a href="/" class="logo footer-logo" aria-label="Diesel Drive Home">
+          DIESEL<span class="logo-accent">DRIVE</span>
+        </a>
+        <p class="footer-desc">
+          4x4 repairs and engine repairs in Ōtāhuhu, South Auckland. Diffs, clutches, suspension, engine diagnostics, diesel and petrol repairs, and engine rebuilds.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Services</p>
+        <ul class="footer-list">
+          <li><a href="/4x4-repairs/">4x4 Repairs</a></li>
+          <li><a href="/4x4-repairs/differential-repairs/">4x4 Diff Repairs</a></li>
+          <li><a href="/4x4-repairs/clutch-replacement/">4x4 Clutch Replacement</a></li>
+          <li><a href="/4x4-repairs/suspension-repairs/">4x4 Suspension Repairs</a></li>
+          <li><a href="/engine-repairs/">Engine Repairs</a></li>
+          <li><a href="/engine-repairs/engine-rebuilds/">Engine Rebuilds</a></li>
+          <li><a href="/engine-repairs/diesel-engine-repairs/">Diesel Engine Repairs</a></li>
+          <li><a href="/engine-repairs/petrol-engine-repairs/">Petrol Engine Repairs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Workshop</p>
+        <ul class="footer-list">
+          <li><a href="/mechanic-otahuhu/">Ōtāhuhu Workshop</a></li>
+          <li><a href="/guides/">4WD &amp; Engine Guides</a></li>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/contact/">Contact &amp; Directions</a></li>
+          <li><a href="/booking/">Book Online</a></li>
+          <li><a href="/admin-login/" class="footer-portal-link" rel="nofollow">Owner Portal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Contact Details</p>
+        <ul class="footer-contact-list">
+          <li>
+            <i data-lucide="map-pin" aria-hidden="true"></i>
+            <span>31c Atkinson Avenue, Ōtāhuhu, Auckland 1062</span>
+          </li>
+          <li>
+            <i data-lucide="phone" aria-hidden="true"></i>
+            <a href="tel:+642102583793">021 0258 3793</a>
+          </li>
+          <li>
+            <i data-lucide="mail" aria-hidden="true"></i>
+            <a href="mailto:z.ali0067@gmail.com">z.ali0067@gmail.com</a>
+          </li>
+          <li>
+            <i data-lucide="clock" aria-hidden="true"></i>
+            <span>Mon–Fri 8:00 AM – 5:00 PM · Sat: By Appointment</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright-text">&copy; <span id="copyright-year">2026</span> Diesel Drive, Ōtāhuhu, Auckland. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container-id" aria-live="polite" aria-atomic="true"></div>
+  <script src="/app.js?v=4.1" defer></script>
+</body>
+</html>
